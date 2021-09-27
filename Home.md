@@ -7,7 +7,7 @@ Software Development Methodology: proses membagi pekerjaan software develpment m
  
 ## KLASIK 
 ### Metode Waterfall
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsalamadian.com%2Fmetode-waterfall%2F&psig=AOvVaw2Bg8oEzAedM1J4gQ9bDhd_&ust=1632793797606000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKDQlYWFnvMCFQAAAAAdAAAAABAD)
+![](https://miro.medium.com/max/1400/1*IaOCeso5P4jFjamwCA3Dxw.jpeg)
 Metode waterfall adalah salah satu jenis model pengembangan aplikasi dan termasuk ke dalam classic life cycle (siklus hidup klasik), yang mana menekankan pada fase yang berurutan dan sistematis. Untuk model pengembangannya, dapat dianalogikan seperti air terjun, dimana setiap tahap dikerjakan secara berurutan mulai dari atas hingga ke bawah. 
 
 Jadi, untuk setiap tahapan tidak boleh dikerjakan secara bersamaan. Sehingga, perbedaan dari metode waterfall dengan metode agile terletak pada tahapan SDLC -nya. Model ini juga termasuk ke dalam pengembangan perangkat lunak yang terbilang kurang iteratif dan fleksibel. Karena, proses yang mengarah pada satu arah saja seperti air terjun.
